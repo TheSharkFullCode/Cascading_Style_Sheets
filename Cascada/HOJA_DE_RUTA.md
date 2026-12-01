@@ -103,7 +103,7 @@ Uno por uno, cada uno en su carpeta con su `.module.css`:
 
 ## Fase 4 — Datos y Context
 
-- [ ] **4.1 `config/variables.js`:** MARCA, MENU, CATEGORIAS y NIVELES. El Navbar pasa a generar su menú desde aquí.
+- [x] **4.1 `config/variables.js`:** MARCA, MENU, CATEGORIAS y NIVELES. El Navbar pasa a generar su menú desde aquí.
 - [ ] **4.2 `data/temas/`:** crea **3 temas de prueba** con la forma de la sección 8.1, con textos cortos, y el `index.js` con el `ORDEN`.
 - [ ] **4.3 `useLocalStorage`.**
 - [ ] **4.4 `CascadaContext` + `useCascada`:** temas, búsqueda y progreso.
